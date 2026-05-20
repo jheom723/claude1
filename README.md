@@ -15,6 +15,10 @@ git clone https://github.com/jheom723/claude1.git
 cd claude1
 ```
 
+## 라이선스
+
+MIT
+
 ## 기여하기
 
 1. 새 브랜치를 만드세요: `git checkout -b feature/내-기능`
